@@ -1,6 +1,17 @@
+```
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
 logs/
-.DS_Store
-.env
-.venv/
+
+# Test files
+.coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+```

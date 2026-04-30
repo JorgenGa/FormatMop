@@ -24,7 +24,7 @@ class Actions:
                     self.counter.increment()
                     print(f"{filename} Deleted")
                     logger.info(f"{filename} was deleted")
-                except TrashPermissionError:
+                except PermissionError:
                     print(f"Error: Failed to move to trash {path_obj}")
                 except OSError as e:
                     print(f"File system error when moving {path_obj}: {e}")
@@ -45,7 +45,7 @@ class Actions:
                     self.counter.increment()
                     print(f"{filename} Deleted")
                     logger.info(f"{filename} was deleted")
-                except TrashPermissionError:
+                except PermissionError:
                     print(f"Error: Failed to move to trash {path_obj}")
                 except OSError as e:
                     print(f"File system error when moving {path_obj}: {e}")
@@ -69,7 +69,7 @@ class Actions:
                         self.counter.increment()
                         print(f"{filename} Deleted")
                         logger.info(f"{filename} was deleted")
-                    except TrashPermissionError:
+                    except PermissionError:
                         print(f"Error: Failed to move to trash {path_obj}")
                     except OSError as e:
                         print(f"File system error when moving {path_obj}: {e}")

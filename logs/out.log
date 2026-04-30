@@ -1,0 +1,174 @@
+2026-04-30 18:24:36.355 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:24:36.369 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:24:36.371 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:24:36.373 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:24:36.373 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:24:36.388 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:24:36.388 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:24:36.409 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:24:36.409 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:24:36.409 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:24:36.411 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:24:36.411 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:24:36.411 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:24:36.429 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:24:36.429 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:24:36.432 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:25:04.833 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:25:04.848 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:25:04.850 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:25:04.852 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:25:04.852 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:25:04.854 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:25:04.854 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:25:04.873 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:25:04.873 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:25:04.873 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:25:04.888 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:25:04.889 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:25:04.889 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:25:04.891 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:25:04.892 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:25:04.894 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:25:14.611 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:25:14.613 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:25:14.627 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:25:14.630 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:25:14.630 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:25:14.632 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:25:14.632 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:25:14.648 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:25:14.648 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:25:14.648 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:25:14.651 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:25:14.651 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:25:14.651 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:25:14.653 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:25:14.654 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:25:14.656 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:25:30.994 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:25:31.010 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:25:31.013 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:25:31.015 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:25:31.015 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:25:31.028 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:25:31.028 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:25:31.050 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:25:31.050 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:25:31.050 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:25:31.054 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:25:31.054 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:25:31.054 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:25:31.070 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:25:31.070 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:25:31.073 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:25:31.109 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:25:31.112 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:25:43.350 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:25:43.352 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:25:43.353 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:25:43.369 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:25:43.369 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:25:43.371 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:25:43.371 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:25:43.387 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:25:43.387 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:25:43.387 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:25:43.390 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:25:43.390 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:25:43.390 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:25:43.393 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:25:43.393 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:25:43.409 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:25:43.411 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:25:43.413 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:43:00.394 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:43:00.409 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:43:00.412 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:43:00.414 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:43:00.414 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:43:00.428 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:43:00.428 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:43:00.434 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:43:00.434 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:43:00.434 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:43:00.446 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:43:00.447 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:43:00.447 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:43:00.450 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:43:00.450 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:43:00.453 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:43:00.468 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:43:00.470 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:43:12.294 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:43:12.294 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:43:12.294 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:43:12.296 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:43:12.296 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:43:12.297 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:43:12.309 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:43:12.310 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:43:12.312 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:43:12.313 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:43:12.315 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:43:12.328 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:43:12.330 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:43:12.331 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:43:12.333 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:43:12.333 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:43:12.334 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:43:12.334 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:47:29.955 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:47:29.955 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:47:29.955 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:47:29.968 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:47:29.968 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:47:29.968 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:47:29.970 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:47:29.971 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:47:29.973 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:47:29.975 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:47:29.977 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:47:29.988 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:47:29.991 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:47:29.993 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:47:30.008 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:47:30.008 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:47:30.011 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:47:30.011 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:47:37.711 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:47:37.711 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:47:37.711 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:47:37.713 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:47:37.713 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:47:37.713 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:47:37.727 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:47:37.727 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:47:37.731 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:47:37.733 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:47:37.735 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:47:37.748 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:47:37.750 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:47:37.752 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:47:37.753 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:47:37.753 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:47:37.755 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:47:37.755 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:53:31.430 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:53:31.433 | INFO     | select_extension:select_only_one:17 - Deleted type was - .pdf
+2026-04-30 18:53:31.435 | INFO     | select_extension:select_only_one:17 - Deleted type was - .txt
+2026-04-30 18:53:31.448 | INFO     | select_extension:select_only_one:17 - Deleted type was - .mp3
+2026-04-30 18:53:31.449 | INFO     | select_extension:select_two:30 - Saved type was - .wav
+2026-04-30 18:53:31.451 | INFO     | select_extension:select_only_one:17 - Deleted type was - .jpg
+2026-04-30 18:53:31.451 | INFO     | select_extension:select_two:30 - Saved type was - .png
+2026-04-30 18:53:31.468 | INFO     | actions:del_certain_ext:26 - file1.txt was deleted
+2026-04-30 18:53:31.468 | INFO     | actions:del_certain_ext:26 - file2.txt was deleted
+2026-04-30 18:53:31.468 | INFO     | actions:del_certain_ext:33 - Total 2 files deleted
+2026-04-30 18:53:31.471 | INFO     | actions:deduplicate_by_ext:47 - file(1).txt was deleted
+2026-04-30 18:53:31.471 | INFO     | actions:deduplicate_by_ext:47 - file(2).txt was deleted
+2026-04-30 18:53:31.471 | INFO     | actions:deduplicate_by_ext:54 - Total 2 files deleted
+2026-04-30 18:53:31.474 | INFO     | actions:deduplicate_two_ext:71 - song.mp3 was deleted
+2026-04-30 18:53:31.474 | INFO     | actions:deduplicate_two_ext:78 - Total 1 files deleted
+2026-04-30 18:53:31.489 | INFO     | actions:deduplicate_two_ext:78 - Total 0 files deleted
+2026-04-30 18:53:31.491 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
+2026-04-30 18:53:31.493 | INFO     | actions:del_certain_ext:33 - Total 0 files deleted
